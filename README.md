@@ -101,10 +101,4 @@ Please find the results and models in this [google drive](https://drive.google.c
 
 If you find our work useful, please cite it as
 ```
-@InProceedings{Yang2023FreeNeRF,
-    author    = {Jiawei Yang and Marco Pavone and Yue Wang},},  
-    title     = {FreeNeRF: Improving Few-shot Neural Rendering with Free Frequency Regularization},
-    booktitle = {Proc. IEEE Conf. on Computer Vision and Pattern Recognition (CVPR)},
-    year      = {2023},
-}
 ```
